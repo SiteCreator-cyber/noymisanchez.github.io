@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Noymi Sanchez | Дешево. Эффективно. Быстро</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background: #ffffff;
+      color: #333333;
+      line-height: 1.6;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* анимация появления при прокрутке */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #f8f9fa;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 1.2rem 1.5rem;
+      border-bottom: 1px solid #e0e0e0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header .title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: #2c3e50;
+    }
+
+    header .btn {
+      display: inline-block;
+      background: #0078ff;
+      color: #ffffff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    header .btn:hover {
+      transform: translateY(-2px);
+      background: #008bff;
+    }
+
+    .cookie-bar {
+      background: #f0f0f2;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 1rem 1.5rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #555555;
+    }
+
+    .cookie-bar a {
+      display: inline-block;
+      background: #0078ff;
+      color: #ffffff;
+      padding: 0.4rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-left: 0.8rem;
+      transition: background 0.2s ease;
+    }
+
+    .cookie-bar a:hover {
+      background: #008dff;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 3rem auto;
+      padding: 1.5rem;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0.4rem;
+      color: #2c3e50;
+      font-weight: 700;
+    }
+
+    .hero p.sub {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 1rem;
+    }
+
+    .hero p.tag {
+      font-size: 1.3rem;
+      font-weight: 500;
+      color: #0078ff;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+      color: #2c3e50;
+    }
+
+    section p {
+      margin-bottom: 0.8rem;
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.9rem;
+      color: #666666;
+      background: #f9f9fa;
+    }
+
+    @media (max-width: 600px) {
+      header .title {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 0.5rem;
+        align-items: flex-start;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero p.tag {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Cookie bar -->
+  <div class="cookie-bar fade-in" id="cookie-bar">
+    Наш сайтечкий использует файлы куки, чтобы всё работало.
+    <a href="javascript:void(0);" onclick="hideCookieBar()">Отлично</a>
+  </div>
+
+  <!-- Header с кнопкой Связаться -->
+  <header>
+    <div class="title">
+      Noymi Sanchez | Дешево. Эффективно. Быстро
+    </div>
+    <a href="mailto:noymi.sanchez@mail.ru" class="btn">Связаться</a>
+  </header>
+
+  <main>
+    <section class="hero fade-in">
+      <h1>Noymi Sanchez</h1>
+      <p class="sub">Разработчик, дизайнер, копирайтер и подкастер.</p>
+      <p class="tag">Создаю приложения, дизайн и сайты. Дорого. Красиво. Эффективно. Инвестируйте в проект — и он изменится до неузнаваемости.</p>
+    </section>
+
+    <section class="fade-in">
+      <h2>Обо мне</h2>
+      <p>Я создаю интерфейсы, сайты и приложения, которые не только выглядят красиво, но и работают эффективно. Люблю превращать сложные задачи в простые и понятные решения.</p>
+    </section>
+
+    <section class="fade-in">
+      <h2>Чем занимаюсь</h2>
+      <p>Разрабатываю приложения, создаю дизайн интерфейсов и сайтов, пишу копирайт (тексты) и веду подкастерский контент. Всё, чтобы ваш проект стал заметным и приносил результат.</p>
+    </section>
+
+    <section class="fade-in">
+      <h2>Контакты</h2>
+      <p>Личная почта: <a href="mailto:noymi.sanchez@mail.ru">noymi.sanchez@mail.ru</a></p>
+
+      <p>Ассистент в Telegram: <a href="https://t.me/typcm" target="_blank">t.me/typcm</a></p>
+
+      <p><strong>Славная тележечка:</strong> <a href="https://t.me/NoymiDesign" target="_blank">t.me/NoymiDesign</a></p>
+    </section>
+  </main>
+
+  <footer class="fade-in">
+    &copy; Noymi Sanchez | Дешево. Эффективно. Быстро
+  </footer>
+
+  <script>
+    // скрываем панель с куками
+    function hideCookieBar() {
+      const bar = document.getElementById("cookie-bar");
+      bar.style.display = "none";
+    }
+
+    // плавное появление блоков при прокрутке
+    function checkVisibility() {
+      const elements = document.querySelectorAll(".fade-in");
+      const windowHeight = window.innerHeight;
+
+      for (let i = 0; i < elements.length; i++) {
+        const rect = elements[i].getBoundingClientRect();
+        if (rect.top < windowHeight * 0.9) {
+          elements[i].classList.add("visible");
+        }
+      }
+    }
+
+    // делаем первый фейд сразу после загрузки
+    document.addEventListener("DOMContentLoaded", () => {
+      setTimeout(() => {
+        checkVisibility();
+      }, 100);
+    });
+
+    window.addEventListener("scroll", checkVisibility);
+    window.addEventListener("resize", checkVisibility);
+  </script>
+</body>
+</html>
